@@ -1,5 +1,5 @@
 import React from 'react';
-import { formatTime, formatDate } from '../../utils/formatters';
+import { formatTime } from '../../utils/formatters';
 import Card from '../common/Card';
 
 const AuditTimeline = ({ logs = [] }) => {

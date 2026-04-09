@@ -8,10 +8,9 @@ const QueueMonitoring = () => {
   const [allPatients, setAllPatients] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  const deptNames = { GEN: 'General Medicine', CAR: 'Cardiology', ORT: 'Orthopedics' };
-  const departments = ['GEN', 'CAR', 'ORT'];
-
   useEffect(() => {
+    const deptNames = { GEN: 'General Medicine', CAR: 'Cardiology', ORT: 'Orthopedics' };
+    const departments = ['GEN', 'CAR', 'ORT'];
     const fetchData = async () => {
       try {
         const statuses = {};
