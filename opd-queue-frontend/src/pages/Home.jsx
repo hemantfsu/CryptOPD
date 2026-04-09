@@ -40,7 +40,7 @@ const Home = () => {
       {/* Hero Section */}
       <div className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16 px-4">
         <div className="max-w-4xl mx-auto text-center space-y-4">
-          <h1 className="text-5xl font-bold">🏥 OPD Queue Management</h1>
+          <h1 className="text-5xl font-bold">🏥 CryptOPD Management</h1>
           <p className="text-xl text-blue-100">
             Transparent, Fair, and Secure Patient Queue System
           </p>

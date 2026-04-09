@@ -55,7 +55,7 @@ const PublicDisplay = () => {
       <div className="text-center mb-12 space-y-4">
         <div className="text-8xl">⚕️</div>
         <h1 className="text-5xl font-bold">Government Hospital</h1>
-        <p className="text-3xl text-blue-200">OPD Queue Management System</p>
+        <p className="text-3xl text-blue-200">CryptOPD Management System</p>
       </div>
 
       {/* Department Indicator */}
