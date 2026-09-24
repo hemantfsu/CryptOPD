@@ -15,8 +15,26 @@ A full-stack web application designed for government hospitals to manage OPD que
 CryptOPD/
 ├── opd-queue-backend/    # Node.js + Express API server
 ├── opd-queue-frontend/   # React frontend
+├── hash-chain/           # Canonicalization, HLC, SHA-256 chain, verification
+├── concurrency/          # Transaction-safe queue operations
+├── schema/               # Reproducibility schema and immutability trigger
+├── benchmarks/           # Hash, concurrency, and overhead benchmarks
 └── README.md
 ```
+
+### Reproducibility Artifacts
+
+The root package contains the paper support code and is independent of the app packages:
+
+```bash
+npm install
+npm run typecheck
+npm run bench:hash
+npm run verify-chain -- ./data/audit-chain.json
+```
+
+The concurrency benchmark requires `DATABASE_URL` and a database populated from `schema/schema.sql`.
+See [CITATION.cff](CITATION.cff) for citation metadata and [LICENSE](LICENSE) for usage terms.
 
 ### Features
 - 🔒 Tamper-proof cryptographic audit trail (SHA-256 hash chaining)

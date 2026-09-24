@@ -1,0 +1,19 @@
+{
+  "name": "cryptopd-reproducibility",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "bench:hash": "ts-node benchmarks/hash-perf.ts",
+    "bench:concurrency": "ts-node benchmarks/concurrency-stress.ts",
+    "bench:overhead": "ts-node benchmarks/overhead.ts",
+    "verify-chain": "ts-node hash-chain/verify-chain.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.10.0",
+    "pg": "^8.11.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
